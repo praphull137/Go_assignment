@@ -12,7 +12,7 @@ import (
 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
 const (
-	StudentName    = "Praphull"
+	StudentName    = "PraphullKumar"
 	StudentSurname = "Pandey"
 	StudentID      = "251ADB002"
 )
