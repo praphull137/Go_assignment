@@ -6,9 +6,9 @@
 // https://pkg.go.dev/sync
 // https://pkg.go.dev/strconv
 // https://www.geeksforgeeks.org/go-language/strings-in-golang/
-// i used gpt for understanding the requirements of my assignment and also program structre,some systex and also some inbuilt functions,
-//
-//	and debugging also..
+// i used gpt for understanding the requirements of my assignment and also program structre,
+// some systex and also some inbuilt functions,and debugging also..
+
 package main
 
 import (
